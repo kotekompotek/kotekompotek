@@ -1,0 +1,18 @@
+{
+  "user": "kotekompotek",
+  "title": "Android, Linux и железо, которое ещё рано выбрасывать",
+  "about": "Пишу приложения для телефона, учу колонки и роутеры новому, чиню то, что под Linux «не поддерживается».",
+  "max_projects": 8,
+  "max_pull_requests": 4,
+  "hide": ["kotekompotek", "autoZF", "obus"],
+  "projects": {
+    "station-xiaozhi": {"icon": "speaker", "text": "Голосовой ассистент XiaoZhi для Яндекс Станции с root-доступом"},
+    "osbus": {"icon": "bus", "text": "Автобусы Усть-Каменогорска: карта, позиции и прогноз прибытия"},
+    "ShizBridge": {"icon": "bridge", "text": "Полный ADB через интернет: Shizuku на телефоне и агент на компьютере"},
+    "Specula-Minima": {"icon": "graph", "text": "Трафик каждого устройства в сети, прямо с роутера на OpenWrt"},
+    "resource-monitor": {"icon": "gauge", "text": "Виджет поверх окон Android: память, процессор, батарея, сеть и пинг"},
+    "treefrogui-mtp-server": {"icon": "pad", "text": "MTP-сервер для ретроконсолей на чипах HiChip HC16xx"},
+    "pegatron-lucid-linux-wifi": {"icon": "wifi", "text": "Оживляет встроенный Wi-Fi планшета Pegatron Lucid под Linux"},
+    "xbox-weak-hw-notes": {"icon": "chip", "text": "Как запускать игры Xbox Series на слабом ПК: DXIL, память, D3D12"}
+  }
+}

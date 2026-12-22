@@ -1,16 +1,23 @@
-## Hi there 👋
+<img src="assets/header.svg" width="100%" alt="kotekompotek: кот в банке компота">
 
-<!--
-**kotekompotek/kotekompotek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Android, Linux и железо, которое ещё рано выбрасывать
 
-Here are some ideas to get you started:
+Пишу приложения для телефона, учу колонки и роутеры новому, чиню то, что под Linux «не поддерживается».
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/kotekompotek/osbus"><img src="assets/osbus.svg" width="415" alt="osbus: Автобусы Усть-Каменогорска: карта, позиции и прогноз прибытия"></a>
+<a href="https://github.com/kotekompotek/xbox-weak-hw-notes"><img src="assets/xbox-weak-hw-notes.svg" width="415" alt="xbox-weak-hw-notes: Как запускать игры Xbox Series на слабом ПК: DXIL, память, D3D12"></a>
+<a href="https://github.com/kotekompotek/treefrogui-mtp-server"><img src="assets/treefrogui-mtp-server.svg" width="415" alt="treefrogui-mtp-server: MTP-сервер для ретроконсолей на чипах HiChip HC16xx"></a>
+<a href="https://github.com/kotekompotek/station-xiaozhi"><img src="assets/station-xiaozhi.svg" width="415" alt="station-xiaozhi: Голосовой ассистент XiaoZhi для Яндекс Станции с root-доступом"></a>
+<a href="https://github.com/kotekompotek/ShizBridge"><img src="assets/ShizBridge.svg" width="415" alt="ShizBridge: Полный ADB через интернет: Shizuku на телефоне и агент на компьютере"></a>
+<a href="https://github.com/kotekompotek/pegatron-lucid-linux-wifi"><img src="assets/pegatron-lucid-linux-wifi.svg" width="415" alt="pegatron-lucid-linux-wifi: Оживляет встроенный Wi-Fi планшета Pegatron Lucid под Linux"></a>
+<a href="https://github.com/kotekompotek/Specula-Minima"><img src="assets/Specula-Minima.svg" width="415" alt="Specula-Minima: Трафик каждого устройства в сети, прямо с роутера на OpenWrt"></a>
+<a href="https://github.com/kotekompotek/resource-monitor"><img src="assets/resource-monitor.svg" width="415" alt="resource-monitor: Виджет поверх окон Android: память, процессор, батарея, сеть и пинг"></a>
+
+**Последние пул-реквесты в чужие проекты**
+
+- [Add Kazakh language (қазақ тілі)](https://github.com/KkeepSilent/disser/pull/4) в KkeepSilent/disser: принят
+- [Исправить шапку на телефоне: навигация 2×2 и подсветка во всю ширину](https://github.com/KkeepSilent/disser/pull/3) в KkeepSilent/disser: принят
+- [Вход через Google с автоматической регистрацией](https://github.com/KkeepSilent/disser/pull/2) в KkeepSilent/disser: открыт
+- [wifi: MTPoC PoC 01 diagnostic audit (research groundwork)](https://github.com/BruceDevices/firmware/pull/3215) в BruceDevices/firmware: открыт
+
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 8 вкладов. Страница обновляется сама.</sub>
