@@ -20,4 +20,4 @@
 - [Вход через Google с автоматической регистрацией](https://github.com/KkeepSilent/disser/pull/2) в KkeepSilent/disser: открыт
 - [wifi: MTPoC PoC 01 diagnostic audit (research groundwork)](https://github.com/BruceDevices/firmware/pull/3215) в BruceDevices/firmware: открыт
 
-<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 75 вкладов. Страница обновляется сама.</sub>
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 78 вкладов. Страница обновляется сама.</sub>
