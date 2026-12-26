@@ -15,9 +15,9 @@
 
 **Последние пул-реквесты в чужие проекты**
 
+- [LoomDesktop builds on Windows without PlatformServices again (#3576)](https://github.com/TelegramMessenger/Loom/pull/3809) в TelegramMessenger/Loom: принят
 - [Add Kazakh language (қазақ тілі)](https://github.com/KkeepSilent/disser/pull/4) в KkeepSilent/disser: принят
 - [Исправить шапку на телефоне: навигация 2×2 и подсветка во всю ширину](https://github.com/KkeepSilent/disser/pull/3) в KkeepSilent/disser: принят
 - [Вход через Google с автоматической регистрацией](https://github.com/KkeepSilent/disser/pull/2) в KkeepSilent/disser: открыт
-- [wifi: MTPoC PoC 01 diagnostic audit (research groundwork)](https://github.com/BruceDevices/firmware/pull/3215) в BruceDevices/firmware: открыт
 
-<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 78 вкладов. Страница обновляется сама.</sub>
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 84 вклада. Страница обновляется сама.</sub>
