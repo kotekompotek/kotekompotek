@@ -4,6 +4,7 @@
 
 Пишу приложения для телефона, учу колонки и роутеры новому, чиню то, что под Linux «не поддерживается».
 
+<a href="https://github.com/kotekompotek/esp32s3-nrf24"><img src="assets/esp32s3-nrf24.svg" width="415" alt="esp32s3-nrf24: Early development, testing needed: nRF24L01+ frames with the ESP32-S3&#x27;s own radio, no nRF24 chip. Direct Arduino library + virtual chip for RF24 firmwares. MIT"></a>
 <a href="https://github.com/kotekompotek/osbus"><img src="assets/osbus.svg" width="415" alt="osbus: Автобусы Усть-Каменогорска: карта, позиции и прогноз прибытия"></a>
 <a href="https://github.com/kotekompotek/xbox-weak-hw-notes"><img src="assets/xbox-weak-hw-notes.svg" width="415" alt="xbox-weak-hw-notes: Как запускать игры Xbox Series на слабом ПК: DXIL, память, D3D12"></a>
 <a href="https://github.com/kotekompotek/treefrogui-mtp-server"><img src="assets/treefrogui-mtp-server.svg" width="415" alt="treefrogui-mtp-server: MTP-сервер для ретроконсолей на чипах HiChip HC16xx"></a>
@@ -11,7 +12,6 @@
 <a href="https://github.com/kotekompotek/ShizBridge"><img src="assets/ShizBridge.svg" width="415" alt="ShizBridge: Полный ADB через интернет: Shizuku на телефоне и агент на компьютере"></a>
 <a href="https://github.com/kotekompotek/pegatron-lucid-linux-wifi"><img src="assets/pegatron-lucid-linux-wifi.svg" width="415" alt="pegatron-lucid-linux-wifi: Оживляет встроенный Wi-Fi планшета Pegatron Lucid под Linux"></a>
 <a href="https://github.com/kotekompotek/Specula-Minima"><img src="assets/Specula-Minima.svg" width="415" alt="Specula-Minima: Трафик каждого устройства в сети, прямо с роутера на OpenWrt"></a>
-<a href="https://github.com/kotekompotek/resource-monitor"><img src="assets/resource-monitor.svg" width="415" alt="resource-monitor: Виджет поверх окон Android: память, процессор, батарея, сеть и пинг"></a>
 
 **Последние пул-реквесты в чужие проекты**
 
@@ -20,4 +20,4 @@
 - [Исправить шапку на телефоне: навигация 2×2 и подсветка во всю ширину](https://github.com/KkeepSilent/disser/pull/3) в KkeepSilent/disser: принят
 - [Вход через Google с автоматической регистрацией](https://github.com/KkeepSilent/disser/pull/2) в KkeepSilent/disser: открыт
 
-<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 97 вкладов. Страница обновляется сама.</sub>
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 81 вклад. Страница обновляется сама.</sub>
