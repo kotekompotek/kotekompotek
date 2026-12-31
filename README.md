@@ -15,9 +15,9 @@
 
 **Последние пул-реквесты в чужие проекты**
 
+- [A painted section header keeps clicks and hover from the rows under it (#6232)](https://github.com/TelegramMessenger/Loom/pull/8204) в TelegramMessenger/Loom: принят
+- [A captured page is drawn once, at its own scale (#4324)](https://github.com/TelegramMessenger/Loom/pull/8092) в TelegramMessenger/Loom: принят
 - [A screen reader is told glass tabs where they are drawn (#4622)](https://github.com/TelegramMessenger/Loom/pull/7837) в TelegramMessenger/Loom: принят
 - [feat(files): hand over any file the model cannot take by local path](https://github.com/grinev/opencode-telegram-bot/pull/343) в grinev/opencode-telegram-bot: открыт
-- [Rust: the documents and pages that tests read keep their line endings on Windows (#3966)](https://github.com/TelegramMessenger/Loom/pull/7675) в TelegramMessenger/Loom: принят
-- [\[WIP\] docs: run the NRF spectrum scanner on a bare ESP32-S3 (no nRF24 chip)](https://github.com/BruceDevices/firmware/pull/3302) в BruceDevices/firmware: открыт
 
-<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 103 вклада. Страница обновляется сама.</sub>
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 82 вклада. Страница обновляется сама.</sub>
