@@ -15,9 +15,9 @@
 
 **Последние пул-реквесты в чужие проекты**
 
+- [Windows: tg: links, Send to and the start with the computer follow rules in Rust (#6232)](https://github.com/TelegramMessenger/Loom/pull/8459) в TelegramMessenger/Loom: принят
+- [A list with a held header shows its children the short way again (#6232)](https://github.com/TelegramMessenger/Loom/pull/8395) в TelegramMessenger/Loom: принят
+- [The held header is drawn over raised rows and over what follows its loop (#6232)](https://github.com/TelegramMessenger/Loom/pull/8307) в TelegramMessenger/Loom: принят
 - [A painted section header keeps clicks and hover from the rows under it (#6232)](https://github.com/TelegramMessenger/Loom/pull/8204) в TelegramMessenger/Loom: принят
-- [A captured page is drawn once, at its own scale (#4324)](https://github.com/TelegramMessenger/Loom/pull/8092) в TelegramMessenger/Loom: принят
-- [A screen reader is told glass tabs where they are drawn (#4622)](https://github.com/TelegramMessenger/Loom/pull/7837) в TelegramMessenger/Loom: принят
-- [feat(files): hand over any file the model cannot take by local path](https://github.com/grinev/opencode-telegram-bot/pull/343) в grinev/opencode-telegram-bot: открыт
 
-<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 82 вклада. Страница обновляется сама.</sub>
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 99 вкладов. Страница обновляется сама.</sub>
