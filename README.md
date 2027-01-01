@@ -15,9 +15,9 @@
 
 **Последние пул-реквесты в чужие проекты**
 
+- [Windows: tg: links, Send to and autostart are asked from Rust (TelegramMessenger/Loom#6232)](https://github.com/TelegramMessenger/telegram-macos/pull/9579) в TelegramMessenger/telegram-macos: принят
 - [Windows: tg: links, Send to and the start with the computer follow rules in Rust (#6232)](https://github.com/TelegramMessenger/Loom/pull/8459) в TelegramMessenger/Loom: принят
 - [A list with a held header shows its children the short way again (#6232)](https://github.com/TelegramMessenger/Loom/pull/8395) в TelegramMessenger/Loom: принят
 - [The held header is drawn over raised rows and over what follows its loop (#6232)](https://github.com/TelegramMessenger/Loom/pull/8307) в TelegramMessenger/Loom: принят
-- [A painted section header keeps clicks and hover from the rows under it (#6232)](https://github.com/TelegramMessenger/Loom/pull/8204) в TelegramMessenger/Loom: принят
 
-<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 99 вкладов. Страница обновляется сама.</sub>
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 87 вкладов. Страница обновляется сама.</sub>
