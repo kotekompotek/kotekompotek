@@ -20,4 +20,4 @@
 - [Windows: tg: links, Send to and autostart are asked from Rust (TelegramMessenger/Loom#6232)](https://github.com/TelegramMessenger/telegram-macos/pull/9579) в TelegramMessenger/telegram-macos: принят
 - [Windows: tg: links, Send to and the start with the computer follow rules in Rust (#6232)](https://github.com/TelegramMessenger/Loom/pull/8459) в TelegramMessenger/Loom: принят
 
-<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 98 вкладов. Страница обновляется сама.</sub>
+<sub>Чем активнее неделя, тем полнее банка. За последние 7 дней: 91 вклад. Страница обновляется сама.</sub>
